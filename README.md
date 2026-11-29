@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-262_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-263_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 262 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 263 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **572** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **573** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 105 | `[████░░░░░░]` (40.1%) |
-| **Medium** | 144 | `[█████░░░░░]` (55.0%) |
-| **Hard** | 13 | `[░░░░░░░░░░]` (5.0%) |
+| **Easy** | 105 | `[████░░░░░░]` (39.9%) |
+| **Medium** | 145 | `[██████░░░░]` (55.1%) |
+| **Hard** | 13 | `[░░░░░░░░░░]` (4.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 139 |
+| Array | 140 |
 | String | 61 |
 | Hash Table | 52 |
 | Math | 37 |
@@ -300,6 +300,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Kill Demodogs](https://codeforces.com/contest/1731/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1731/B) |
 | LeetCode | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | cpp | [View Solution](./LeetCode/Medium/875-koko-eating-bananas) |
 | Codeforces | [Koshary](https://codeforces.com/contest/2227/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/A) |
+| LeetCode | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | cpp | [View Solution](./LeetCode/Medium/215-kth-largest-element-in-an-array) |
 | LeetCode | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | cpp | [View Solution](./LeetCode/Easy/1539-kth-missing-positive-number) |
 | LeetCode | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | cpp | [View Solution](./LeetCode/Medium/230-kth-smallest-element-in-a-bst) |
 | LeetCode | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | cpp | [View Solution](./LeetCode/Medium/378-kth-smallest-element-in-a-sorted-matrix) |
