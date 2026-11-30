@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-11-30 | Leetcode | Two Sum | cpp |
 | 2026-11-29 | Leetcode | Rank Transform of an Array | cpp |
 | 2026-11-29 | Leetcode | Kth Largest Element in an Array | cpp |
 | 2026-11-27 | Codeforces | Finding Shapes in the Clouds | C++23 (GCC 14-64, msys2) |
