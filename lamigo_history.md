@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-11-30 | Leetcode | Contains Duplicate | cpp |
 | 2026-11-30 | Leetcode | Two Sum | cpp |
 | 2026-11-30 | Leetcode | Two Sum | cpp |
 | 2026-11-29 | Leetcode | Rank Transform of an Array | cpp |
