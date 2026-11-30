@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-265_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-266_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 265 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 266 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **575** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **576** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (40.4%) |
-| **Medium** | 146 | `[█████░░░░░]` (54.7%) |
+| **Easy** | 108 | `[████░░░░░░]` (40.3%) |
+| **Medium** | 147 | `[█████░░░░░]` (54.9%) |
 | **Hard** | 13 | `[░░░░░░░░░░]` (4.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 143 |
+| Array | 144 |
 | String | 62 |
-| Hash Table | 55 |
+| Hash Table | 56 |
 | Math | 37 |
 | Tree | 36 |
 | Binary Tree | 36 |
 | Two Pointers | 36 |
+| Sorting | 31 |
 | Binary Search | 30 |
-| Sorting | 30 |
 | Dynamic Programming | 28 |
 
 
@@ -268,6 +268,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Grasshopper on a Line](https://codeforces.com/contest/1837/problem/A) | C++20 (GCC 13-64) | [View Solution](./Codeforces/1837/A) |
 | LeetCode | [H-Index](https://leetcode.com/problems/h-index/) | cpp | [View Solution](./LeetCode/Medium/274-h-index) |
 | Codeforces | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | C++20 (GCC 13-64) | [View Solution](./Codeforces/1903/A) |
+| LeetCode | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | cpp | [View Solution](./LeetCode/Medium/846-hand-of-straights) |
 | Codeforces | [Helmets in Night Light](https://codeforces.com/contest/1876/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1876/A) |
 | Codeforces | [Hexadecimal's theorem](https://codeforces.com/contest/199/problem/A) | C++20 (GCC 13-64) | [View Solution](./Codeforces/199/A) |
 | Codeforces | [Hey, It's Me, Souvlakity](https://codeforces.com/contest/2261/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2261/A) |
