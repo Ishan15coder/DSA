@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 107 | `[████░░░░░░]` (40.2%) |
-| **Medium** | 146 | `[█████░░░░░]` (54.9%) |
+| **Easy** | 108 | `[████░░░░░░]` (40.4%) |
+| **Medium** | 146 | `[█████░░░░░]` (54.7%) |
 | **Hard** | 13 | `[░░░░░░░░░░]` (4.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 142 |
+| Array | 143 |
 | String | 62 |
-| Hash Table | 54 |
+| Hash Table | 55 |
 | Math | 37 |
 | Tree | 36 |
 | Binary Tree | 36 |
 | Two Pointers | 36 |
 | Binary Search | 30 |
-| Sorting | 29 |
+| Sorting | 30 |
 | Dynamic Programming | 28 |
 
 
