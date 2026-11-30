@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-264_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-265_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 264 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 265 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **574** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **575** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,24 +39,24 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 107 | `[████░░░░░░]` (40.4%) |
-| **Medium** | 145 | `[█████░░░░░]` (54.7%) |
+| **Easy** | 107 | `[████░░░░░░]` (40.2%) |
+| **Medium** | 146 | `[█████░░░░░]` (54.9%) |
 | **Hard** | 13 | `[░░░░░░░░░░]` (4.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 141 |
-| String | 61 |
-| Hash Table | 53 |
+| Array | 142 |
+| String | 62 |
+| Hash Table | 54 |
 | Math | 37 |
 | Tree | 36 |
 | Binary Tree | 36 |
 | Two Pointers | 36 |
 | Binary Search | 30 |
+| Sorting | 29 |
 | Dynamic Programming | 28 |
-| Depth-First Search | 28 |
 
 
 ## Synced Solutions Index
@@ -153,6 +153,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | cpp | [View Solution](./LeetCode/Unknown/construct-binary-tree-from-inorder-and-postorder-traversal) |
 | LeetCode | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | cpp | [View Solution](./LeetCode/Medium/105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | LeetCode | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | cpp | [View Solution](./LeetCode/Unknown/construct-uniform-parity-array-i) |
+| LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp | [View Solution](./LeetCode/Easy/217-contains-duplicate) |
 | LeetCode | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | cpp | [View Solution](./LeetCode/Easy/219-contains-duplicate-ii) |
 | Codeforces | [Contrast Value](https://codeforces.com/contest/1832/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1832/C) |
 | LeetCode | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | cpp | [View Solution](./LeetCode/Easy/1290-convert-binary-number-in-a-linked-list-to-integer) |
