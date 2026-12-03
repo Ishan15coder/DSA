@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-268_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-269_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 268 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 269 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **578** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **579** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,22 +39,22 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (39.9%) |
-| **Medium** | 149 | `[█████░░░░░]` (55.0%) |
-| **Hard** | 14 | `[█░░░░░░░░░]` (5.2%) |
+| **Easy** | 108 | `[████░░░░░░]` (39.6%) |
+| **Medium** | 150 | `[█████░░░░░]` (54.9%) |
+| **Hard** | 15 | `[█░░░░░░░░░]` (5.5%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 145 |
+| Array | 146 |
 | String | 62 |
 | Hash Table | 57 |
 | Math | 37 |
+| Two Pointers | 37 |
 | Tree | 36 |
 | Binary Tree | 36 |
-| Two Pointers | 36 |
-| Sorting | 32 |
+| Sorting | 33 |
 | Binary Search | 30 |
 | Dynamic Programming | 28 |
 
@@ -223,6 +223,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | cpp | [View Solution](./LeetCode/Easy/509-fibonacci-number) |
 | LeetCode | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | cpp | [View Solution](./LeetCode/Medium/438-find-all-anagrams-in-a-string) |
 | LeetCode | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | cpp | [View Solution](./LeetCode/Medium/34-find-first-and-last-position-of-element-in-sorted-array) |
+| LeetCode | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | cpp | [View Solution](./LeetCode/Medium/373-find-k-pairs-with-smallest-sums) |
 | LeetCode | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | cpp | [View Solution](./LeetCode/Hard/295-find-median-from-data-stream) |
 | LeetCode | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | cpp | [View Solution](./LeetCode/Medium/153-find-minimum-in-rotated-sorted-array) |
 | LeetCode | [Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | cpp | [View Solution](./LeetCode/Hard/154-find-minimum-in-rotated-sorted-array-ii) |
