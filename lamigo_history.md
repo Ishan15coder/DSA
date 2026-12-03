@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-03 | Leetcode | Find K Pairs with Smallest Sums | cpp |
 | 2026-12-03 | Leetcode | Find Median from Data Stream | cpp |
 | 2026-12-02 | Leetcode | Merge k Sorted Lists | cpp |
 | 2026-11-30 | Leetcode | Hand of Straights | cpp |
