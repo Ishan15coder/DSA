@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-269_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-270_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 269 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 270 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **579** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **580** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -596,6 +596,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Three Piles](https://codeforces.com/contest/2290/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2290/A) |
 | Codeforces | [Three Piles](https://codeforces.com/contest/2266/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2266/B) |
 | Codeforces | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2250/A) |
+| LeetCode | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | cpp | [View Solution](./LeetCode/Unknown/time-needed-to-receive-candy) |
 | LeetCode | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | cpp | [View Solution](./LeetCode/Medium/347-top-k-frequent-elements) |
 | LeetCode | [Total Distance Traveled](https://leetcode.com/problems/total-distance-traveled/) | cpp | [View Solution](./LeetCode/Unknown/total-distance-traveled) |
 | Codeforces | [Towers of Boxes](https://codeforces.com/contest/2203/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2203/A) |
