@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-270_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-271_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 270 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 271 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **580** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **581** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,9 +39,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (39.6%) |
-| **Medium** | 150 | `[█████░░░░░]` (54.9%) |
-| **Hard** | 15 | `[█░░░░░░░░░]` (5.5%) |
+| **Easy** | 108 | `[████░░░░░░]` (39.1%) |
+| **Medium** | 153 | `[██████░░░░]` (55.4%) |
+| **Hard** | 15 | `[█░░░░░░░░░]` (5.4%) |
 
 ## Top LeetCode Topics
 
@@ -620,6 +620,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | cpp | [View Solution](./LeetCode/Easy/125-valid-palindrome) |
 | LeetCode | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | cpp | [View Solution](./LeetCode/Easy/20-valid-parentheses) |
 | LeetCode | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | cpp | [View Solution](./LeetCode/Medium/678-valid-parenthesis-string) |
+| LeetCode | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | cpp | [View Solution](./LeetCode/Medium/4132-valid-prefix-sum-rearrangement) |
 | LeetCode | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | cpp | [View Solution](./LeetCode/Medium/98-validate-binary-search-tree) |
 | Codeforces | [Vasilije in Cacak](https://codeforces.com/contest/1878/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1878/C) |
 | LeetCode | [Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | cpp | [View Solution](./LeetCode/Hard/987-vertical-order-traversal-of-a-binary-tree) |
