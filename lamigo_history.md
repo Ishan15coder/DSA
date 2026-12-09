@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-08 | Leetcode | Valid Prefix Sum Rearrangement | cpp |
 | 2026-12-05 | Leetcode | Time Needed to Receive Candy | cpp |
 | 2026-12-03 | Leetcode | Find K Pairs with Smallest Sums | cpp |
 | 2026-12-03 | Leetcode | Find Median from Data Stream | cpp |
