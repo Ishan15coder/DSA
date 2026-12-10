@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-271_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-272_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 271 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 272 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **581** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **582** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -180,6 +180,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/237-delete-node-in-a-linked-list) |
 | LeetCode | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/2095-delete-the-middle-node-of-a-linked-list) |
 | Codeforces | [Deletive Editing](https://codeforces.com/contest/1666/problem/D) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1666/D) |
+| LeetCode | [Design Twitter](https://leetcode.com/problems/design-twitter/) | cpp | [View Solution](./LeetCode/Medium/355-design-twitter) |
 | Codeforces | [Desorting](https://codeforces.com/contest/1853/problem/A) | C++20 (GCC 13-64) | [View Solution](./Codeforces/1853/A) |
 | Codeforces | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2237/A) |
 | Codeforces | [Destruction of the Dandelion Fields](https://codeforces.com/contest/2148/problem/D) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2148/D) |
