@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-272_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-273_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 272 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 273 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **582** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **583** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (39.1%) |
-| **Medium** | 153 | `[██████░░░░]` (55.4%) |
+| **Easy** | 108 | `[████░░░░░░]` (39.0%) |
+| **Medium** | 154 | `[██████░░░░]` (55.6%) |
 | **Hard** | 15 | `[█░░░░░░░░░]` (5.4%) |
 
 ## Top LeetCode Topics
@@ -49,7 +49,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | :--- | :--- |
 | Array | 146 |
 | String | 62 |
-| Hash Table | 57 |
+| Hash Table | 58 |
 | Math | 37 |
 | Two Pointers | 37 |
 | Tree | 36 |
@@ -397,6 +397,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2260/B) |
 | Codeforces | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2260/A) |
 | Codeforces | [Monsters](https://codeforces.com/contest/1849/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1849/B) |
+| LeetCode | [Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/) | cpp | [View Solution](./LeetCode/Medium/3092-most-frequent-ids) |
 | Codeforces | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1374/C) |
 | LeetCode | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | cpp | [View Solution](./LeetCode/Easy/283-move-zeroes) |
 | Codeforces | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1374/B) |
