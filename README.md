@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-274_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-275_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 274 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 275 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **584** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **585** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,22 +39,22 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (38.8%) |
-| **Medium** | 155 | `[██████░░░░]` (55.8%) |
+| **Easy** | 108 | `[████░░░░░░]` (38.6%) |
+| **Medium** | 157 | `[██████░░░░]` (56.1%) |
 | **Hard** | 15 | `[█░░░░░░░░░]` (5.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 147 |
+| Array | 149 |
 | String | 62 |
 | Hash Table | 59 |
 | Math | 37 |
 | Two Pointers | 37 |
 | Tree | 36 |
 | Binary Tree | 36 |
-| Sorting | 33 |
+| Sorting | 34 |
 | Binary Search | 30 |
 | Dynamic Programming | 28 |
 
@@ -360,6 +360,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Maximum Median](https://codeforces.com/contest/1201/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1201/C) |
 | LeetCode | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | cpp | [View Solution](./LeetCode/Easy/1614-maximum-nesting-depth-of-the-parentheses) |
 | LeetCode | [Maximum Number of Eaten Apples](https://leetcode.com/problems/maximum-number-of-eaten-apples/) | cpp | [View Solution](./LeetCode/Medium/1705-maximum-number-of-eaten-apples) |
+| LeetCode | [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/) | cpp | [View Solution](./LeetCode/Medium/1353-maximum-number-of-events-that-can-be-attended) |
 | LeetCode | [Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/) | cpp | [View Solution](./LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards) |
 | LeetCode | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | cpp | [View Solution](./LeetCode/Medium/152-maximum-product-subarray) |
 | LeetCode | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | cpp | [View Solution](./LeetCode/Medium/53-maximum-subarray) |
