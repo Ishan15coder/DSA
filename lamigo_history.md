@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-16 | Leetcode | Total Cost to Hire K Workers | cpp |
 | 2026-12-15 | Leetcode | Maximum Number of Events That Can Be Attended | cpp |
 | 2026-12-12 | Leetcode | Maximum Number of Eaten Apples | cpp |
 | 2026-12-11 | Leetcode | Most Frequent IDs | cpp |
