@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-275_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-276_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 275 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 276 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **585** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **586** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (38.6%) |
-| **Medium** | 157 | `[██████░░░░]` (56.1%) |
-| **Hard** | 15 | `[█░░░░░░░░░]` (5.4%) |
+| **Easy** | 108 | `[████░░░░░░]` (38.4%) |
+| **Medium** | 158 | `[██████░░░░]` (56.2%) |
+| **Hard** | 15 | `[█░░░░░░░░░]` (5.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 149 |
+| Array | 150 |
 | String | 62 |
 | Hash Table | 59 |
+| Two Pointers | 38 |
 | Math | 37 |
-| Two Pointers | 37 |
 | Tree | 36 |
 | Binary Tree | 36 |
 | Sorting | 34 |
@@ -602,6 +602,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2250/A) |
 | LeetCode | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | cpp | [View Solution](./LeetCode/Unknown/time-needed-to-receive-candy) |
 | LeetCode | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | cpp | [View Solution](./LeetCode/Medium/347-top-k-frequent-elements) |
+| LeetCode | [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | cpp | [View Solution](./LeetCode/Medium/2462-total-cost-to-hire-k-workers) |
 | LeetCode | [Total Distance Traveled](https://leetcode.com/problems/total-distance-traveled/) | cpp | [View Solution](./LeetCode/Unknown/total-distance-traveled) |
 | Codeforces | [Towers of Boxes](https://codeforces.com/contest/2203/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2203/A) |
 | Codeforces | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1744/C) |
