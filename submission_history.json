@@ -1,5 +1,13 @@
 [
   {
+    "id": "2218227823",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1797406385000,
+    "title": "Total Cost to Hire K Workers",
+    "titleSlug": "total-cost-to-hire-k-workers"
+  },
+  {
     "id": "2217947335",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -6306,10 +6314,10 @@
     "titleSlug": "valid-anagram"
   },
   {
-    "id": "2218227823",
-    "title": "Total Cost to Hire K Workers",
-    "titleSlug": "total-cost-to-hire-k-workers",
-    "timestamp": 1797406385000,
+    "id": "2227465340",
+    "title": "Number of Provinces",
+    "titleSlug": "number-of-provinces",
+    "timestamp": 1798553987000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
