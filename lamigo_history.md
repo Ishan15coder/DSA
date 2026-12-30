@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-30 | Leetcode | Flood Fill | cpp |
 | 2026-12-30 | Leetcode | Number of Islands | cpp |
 | 2026-12-29 | Leetcode | Number of Provinces | cpp |
 | 2026-12-16 | Leetcode | Total Cost to Hire K Workers | cpp |
