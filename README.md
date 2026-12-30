@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 108 | `[████░░░░░░]` (38.4%) |
-| **Medium** | 158 | `[██████░░░░]` (56.2%) |
+| **Easy** | 108 | `[████░░░░░░]` (38.3%) |
+| **Medium** | 159 | `[██████░░░░]` (56.4%) |
 | **Hard** | 15 | `[█░░░░░░░░░]` (5.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 150 |
+| Array | 151 |
 | String | 62 |
 | Hash Table | 59 |
 | Two Pointers | 38 |
@@ -56,7 +56,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Binary Tree | 36 |
 | Sorting | 34 |
 | Binary Search | 30 |
-| Dynamic Programming | 28 |
+| Depth-First Search | 29 |
 
 
 ## Synced Solutions Index
