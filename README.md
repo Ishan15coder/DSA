@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-276_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-277_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-310_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 276 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 277 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 310 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **586** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **587** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -415,6 +415,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | cpp | [View Solution](./LeetCode/Easy/191-number-of-1-bits) |
 | LeetCode | [Number of Employees Who Met the Target](https://leetcode.com/problems/number-of-employees-who-met-the-target/) | cpp | [View Solution](./LeetCode/Easy/2798-number-of-employees-who-met-the-target) |
 | LeetCode | [Number of Enclaves](https://leetcode.com/problems/number-of-enclaves/) | cpp | [View Solution](./LeetCode/Medium/1020-number-of-enclaves) |
+| LeetCode | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | cpp | [View Solution](./LeetCode/Medium/200-number-of-islands) |
 | LeetCode | [Number of Prefix Connected Groups](https://leetcode.com/problems/number-of-prefix-connected-groups/) | cpp | [View Solution](./LeetCode/Medium/3839-number-of-prefix-connected-groups) |
 | LeetCode | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | cpp | [View Solution](./LeetCode/Medium/547-number-of-provinces) |
 | LeetCode | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | cpp | [View Solution](./LeetCode/Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
