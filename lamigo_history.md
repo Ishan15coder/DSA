@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2027-01-02 | Leetcode | Rotting Oranges | cpp |
 | 2026-12-30 | Leetcode | Flood Fill | cpp |
 | 2026-12-30 | Leetcode | Number of Islands | cpp |
 | 2026-12-29 | Leetcode | Number of Provinces | cpp |
